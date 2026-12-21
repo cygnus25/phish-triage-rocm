@@ -1,0 +1,24 @@
+From: Accounts Payable <invoices@billing-portal.invalid>
+To: alex.chen@acme-uni.test
+Reply-To: pay@quick-wire.invalid
+Return-Path: <mailer@billing-portal.invalid>
+Subject: OVERDUE Invoice #INV-99812 — Remittance required today
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <p03@bench.invalid>
+Received: from unknown.invalid ([203.0.113.91]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=fail smtp.mailfrom=billing-portal.invalid; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_Bench_001"
+
+------=_Part_Bench_001
+Content-Type: text/plain; charset=utf-8
+
+Please open the attached secure invoice document and sign in with your corporate credentials to avoid late fees.
+
+------=_Part_Bench_001
+Content-Type: application/octet-stream; name="Invoice_99812.pdf.html"
+Content-Disposition: attachment; filename="Invoice_99812.pdf.html"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDX0JFTklHTl9QTEFDRUhPTERFUl9OT19QQVlMT0FE
+------=_Part_Bench_001--

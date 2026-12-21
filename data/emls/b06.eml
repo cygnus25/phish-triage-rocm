@@ -1,0 +1,12 @@
+From: Student Club <secclub@acme-uni.test>
+To: alex.chen@acme-uni.test
+Return-Path: <bounce@acme-uni.test>
+Subject: CTF practice session moved to Room WT402
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <b06@bench.invalid>
+Received: from mail.acme-uni.test ([192.0.2.10]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=pass smtp.mailfrom=acme-uni.test; dkim=pass header.d=acme-uni.test; dmarc=pass header.from=acme-uni.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Heads up: Thursday's defensive log analysis workshop is now in WT402. Bring your laptop.

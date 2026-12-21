@@ -1,0 +1,12 @@
+From: Microsoft 365 Security <alert@micr0soft-support.invalid>
+To: alex.chen@acme-uni.test
+Return-Path: <alert@micr0soft-support.invalid>
+Subject: Unusual sign-in activity detected — confirm identity
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <p02@bench.invalid>
+Received: from unknown.invalid ([198.51.100.77]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=softfail smtp.mailfrom=micr0soft-support.invalid; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+We blocked an unauthorized login. Verify your account immediately at https://m365-secure-check.invalid/auth

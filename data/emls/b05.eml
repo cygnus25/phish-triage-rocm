@@ -1,0 +1,23 @@
+From: KiwiCloud Billing <billing@kiwicloud.test>
+To: alex.chen@acme-uni.test
+Return-Path: <bounce@kiwicloud.test>
+Subject: Monthly receipt for November 2026
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <b05@bench.invalid>
+Received: from mail.kiwicloud.test ([192.0.2.10]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=pass smtp.mailfrom=kiwicloud.test; dkim=pass header.d=kiwicloud.test; dmarc=pass header.from=kiwicloud.test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_Bench_001"
+
+------=_Part_Bench_001
+Content-Type: text/plain; charset=utf-8
+
+Thanks for your payment of $12.00 NZD. Download your invoice from https://console.kiwicloud.test/billing.
+
+------=_Part_Bench_001
+Content-Type: application/octet-stream; name="receipt_nov2026.pdf"
+Content-Disposition: attachment; filename="receipt_nov2026.pdf"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDX0JFTklHTl9QTEFDRUhPTERFUl9OT19QQVlMT0FE
+------=_Part_Bench_001--

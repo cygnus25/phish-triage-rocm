@@ -1,0 +1,23 @@
+From: Payroll <payroll@parttime-cafe.test>
+To: alex.chen@acme-uni.test
+Return-Path: <bounce@parttime-cafe.test>
+Subject: Payslip for week ending 20 Dec 2026
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <b12@bench.invalid>
+Received: from mail.parttime-cafe.test ([192.0.2.10]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=pass smtp.mailfrom=parttime-cafe.test; dkim=pass header.d=parttime-cafe.test; dmarc=pass header.from=parttime-cafe.test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_Bench_001"
+
+------=_Part_Bench_001
+Content-Type: text/plain; charset=utf-8
+
+Your payslip for this week is attached. Reply to payroll@parttime-cafe.test if you have any questions.
+
+------=_Part_Bench_001
+Content-Type: application/octet-stream; name="payslip_w51.pdf"
+Content-Disposition: attachment; filename="payslip_w51.pdf"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDX0JFTklHTl9QTEFDRUhPTERFUl9OT19QQVlMT0FE
+------=_Part_Bench_001--

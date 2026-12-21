@@ -1,0 +1,23 @@
+From: IT Patch Bot <patch@update-agent.invalid>
+To: alex.chen@acme-uni.test
+Return-Path: <patch@update-agent.invalid>
+Subject: Critical VPN client update required
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <p13@bench.invalid>
+Received: from unknown.invalid ([203.0.113.210]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_Bench_001"
+
+------=_Part_Bench_001
+Content-Type: text/plain; charset=utf-8
+
+Run the attached updater script to maintain campus VPN access.
+
+------=_Part_Bench_001
+Content-Type: application/octet-stream; name="vpn_update.js"
+Content-Disposition: attachment; filename="vpn_update.js"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDX0JFTklHTl9QTEFDRUhPTERFUl9OT19QQVlMT0FE
+------=_Part_Bench_001--

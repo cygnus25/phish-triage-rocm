@@ -1,0 +1,12 @@
+From: NZ Courier Service <delivery@parcel-fee.invalid>
+To: alex.chen@acme-uni.test
+Return-Path: <delivery@parcel-fee.invalid>
+Subject: Final notice: $2.99 customs fee required to release parcel
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <p05@bench.invalid>
+Received: from unknown.invalid ([203.0.113.12]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=fail smtp.mailfrom=parcel-fee.invalid; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your package is held at customs. Pay the fee within 12 hours or it will be returned: http://203.0.113.12/pay/customs

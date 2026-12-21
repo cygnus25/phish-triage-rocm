@@ -1,0 +1,12 @@
+From: Local Courier <tracking@parcelnz.test>
+To: alex.chen@acme-uni.test
+Return-Path: <bounce@parcelnz.test>
+Subject: Your parcel was delivered to reception
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <b07@bench.invalid>
+Received: from mail.parcelnz.test ([192.0.2.10]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=pass smtp.mailfrom=parcelnz.test; dkim=pass header.d=parcelnz.test; dmarc=pass header.from=parcelnz.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Tracking #PNZ-44102 was left at reception at 14:20. View proof: https://parcelnz.test/track/44102

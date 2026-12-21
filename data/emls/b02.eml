@@ -1,0 +1,23 @@
+From: Course Coordinator <cs301@acme-uni.test>
+To: alex.chen@acme-uni.test
+Return-Path: <bounce@acme-uni.test>
+Subject: Lab 4 rubric posted on LMS
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <b02@bench.invalid>
+Received: from mail.acme-uni.test ([192.0.2.10]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=pass smtp.mailfrom=acme-uni.test; dkim=pass header.d=acme-uni.test; dmarc=pass header.from=acme-uni.test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_Bench_001"
+
+------=_Part_Bench_001
+Content-Type: text/plain; charset=utf-8
+
+The updated Lab 4 rubric is now available on https://lms.acme-uni.test/cs301/lab4. Please review before Friday.
+
+------=_Part_Bench_001
+Content-Type: application/octet-stream; name="lab4_rubric.pdf"
+Content-Disposition: attachment; filename="lab4_rubric.pdf"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDX0JFTklHTl9QTEFDRUhPTERFUl9OT19QQVlMT0FE
+------=_Part_Bench_001--

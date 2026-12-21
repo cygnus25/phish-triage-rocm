@@ -1,0 +1,12 @@
+From: GitHub Notifications <noreply@gitforge.test>
+To: alex.chen@acme-uni.test
+Return-Path: <bounce@gitforge.test>
+Subject: [cygnus/lab-notes] Pull request #12 merged
+Date: Mon, 21 Dec 2026 09:14:22 +1300
+Message-ID: <b04@bench.invalid>
+Received: from mail.gitforge.test ([192.0.2.10]) by mx.acme-uni.test with ESMTPS; Mon, 21 Dec 2026 09:14:22 +1300
+Authentication-Results: mx.acme-uni.test; spf=pass smtp.mailfrom=gitforge.test; dkim=pass header.d=gitforge.test; dmarc=pass header.from=gitforge.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+PR #12 was merged into main. View diff: https://gitforge.test/cygnus/lab-notes/pull/12
