@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-24T08:59:38",
+  "mode": "llm_baseline",
+  "model": "Qwen/Qwen2.5-32B-Instruct",
+  "metrics": {
+    "n": 150,
+    "tp": 47,
+    "fp": 15,
+    "fn": 3,
+    "tn": 85,
+    "hard_ham_fp": "10/50",
+    "precision": 75.8,
+    "recall": 94.0,
+    "f1": 83.9,
+    "fpr": 15.0,
+    "valid_json_pct": 100.0,
+    "avg_latency_s": 0.497
+  }
+}

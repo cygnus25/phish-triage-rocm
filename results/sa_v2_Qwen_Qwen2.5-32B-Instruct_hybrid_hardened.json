@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-24T09:00:48",
+  "mode": "hybrid_hardened",
+  "model": "Qwen/Qwen2.5-32B-Instruct",
+  "metrics": {
+    "n": 150,
+    "tp": 34,
+    "fp": 23,
+    "fn": 16,
+    "tn": 77,
+    "hard_ham_fp": "15/50",
+    "precision": 59.6,
+    "recall": 68.0,
+    "f1": 63.6,
+    "fpr": 23.0,
+    "valid_json_pct": 99.3,
+    "avg_latency_s": 0.463
+  }
+}

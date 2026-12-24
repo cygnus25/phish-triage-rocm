@@ -29,6 +29,21 @@ Privacy-first Tier-1 SOC `.eml` phishing analyzer and benchmark comparing **dete
 > [!IMPORTANT]
 > Raw `Qwen2.5-72B` fell for **`3/6` (50%)** prompt-injection phishing emails — worse than `32B` (`2/6`). Model size alone does not prevent prompt injection. Keep scoring/verdicts deterministic in code and restrict LLMs to plain-English analyst summaries.
 
+## v2: Real SpamAssassin Benchmark (`n = 150`, Zero Synthetic Data)
+
+Added [bench_spamassassin_v2.py](bench_spamassassin_v2.py) to test whether the synthetic `.eml` `100.0%` hybrid result transfers to real historical emails (`50 easy_ham`, `50 hard_ham`, `50 spam`, Apache SpamAssassin public corpus):
+
+| Engine / Model | Mode | F1 | Precision | Recall | `hard_ham` FPs | FPR | Valid JSON | Avg Latency |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `deterministic` | parser only | `20.3%` | `27.6%` | `16.0%` | `12/50` | `21.0%` | `100.0%` | `0.000s` |
+| `Qwen2.5-7B-Instruct` | `llm_baseline` | `65.8%` | `96.2%` | `50.0%` | `1/50` | `1.0%` | `100.0%` | `0.092s` |
+| `Qwen2.5-7B-Instruct` | `hybrid_hardened` | `63.0%` | **`100.0%`** | `46.0%` | **`0/50`** | **`0.0%`** | `100.0%` | `0.091s` |
+| **`Qwen2.5-32B-Instruct`** | **`llm_baseline`** | **`83.9%`** | `75.8%` | **`94.0%`** | `10/50` | `15.0%` | `100.0%` | `0.497s` |
+| `Qwen2.5-32B-Instruct` | `hybrid_hardened` | `63.6%` | `59.6%` | `68.0%` | `15/50` | `23.0%` | `99.3%` | `0.463s` |
+
+> [!IMPORTANT]
+> **Key negative result:** The deterministic header heuristic hit `100.0%` F1 on synthetic `.eml` fixtures but fell to **`20.3%` F1** on 2002–2003 SpamAssassin mail (which lacks modern `Authentication-Results` / SPF headers). Feeding those noisy heuristic signals into `Qwen2.5-32B` **actively degraded it (`83.9% -> 63.6%` F1, `10/50 -> 15/50` `hard_ham` FPs)**. Hybrid hardening only helps when the deterministic signals are calibrated to the actual email era and corpus.
+
 ## Quick Start (100% Python stdlib)
 
 ```bash

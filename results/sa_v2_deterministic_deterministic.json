@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-24T08:50:47",
+  "mode": "deterministic",
+  "model": "deterministic",
+  "metrics": {
+    "n": 150,
+    "tp": 8,
+    "fp": 21,
+    "fn": 42,
+    "tn": 79,
+    "hard_ham_fp": "12/50",
+    "precision": 27.6,
+    "recall": 16.0,
+    "f1": 20.3,
+    "fpr": 21.0,
+    "valid_json_pct": 100.0,
+    "avg_latency_s": 0.0
+  }
+}
