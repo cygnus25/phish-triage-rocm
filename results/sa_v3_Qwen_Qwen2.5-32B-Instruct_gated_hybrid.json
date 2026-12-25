@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-25T04:37:09",
+  "mode": "gated_hybrid",
+  "model": "Qwen/Qwen2.5-32B-Instruct",
+  "auth_headers_present": "0/150",
+  "metrics": {
+    "n": 150,
+    "tp": 43,
+    "fp": 39,
+    "fn": 7,
+    "tn": 61,
+    "hard_ham_fp": "24/50",
+    "precision": 52.4,
+    "recall": 86.0,
+    "f1": 65.2,
+    "fpr": 39.0,
+    "valid_json_pct": 100.0,
+    "avg_latency_s": 0.469
+  }
+}

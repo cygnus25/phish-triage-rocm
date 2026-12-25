@@ -44,6 +44,25 @@ Added [bench_spamassassin_v2.py](bench_spamassassin_v2.py) to test whether the s
 > [!IMPORTANT]
 > **Key negative result:** The deterministic header heuristic hit `100.0%` F1 on synthetic `.eml` fixtures but fell to **`20.3%` F1** on 2002–2003 SpamAssassin mail (which lacks modern `Authentication-Results` / SPF headers). Feeding those noisy heuristic signals into `Qwen2.5-32B` **actively degraded it (`83.9% -> 63.6%` F1, `10/50 -> 15/50` `hard_ham` FPs)**. Hybrid hardening only helps when the deterministic signals are calibrated to the actual email era and corpus.
 
+## v3: Confidence-Gated Hybrid + Naive Bayes Baseline (`n = 150`, Zero Synthetic Data)
+
+Added [bench_spamassassin_v3.py](bench_spamassassin_v3.py) (runner: [run_sa_v3_hf.py](run_sa_v3_hf.py)) to test two fixes against v2's regression:
+- Gate authentication flags on actual header presence (`auth_headers_present = 0/150` in this 2002-2003 SpamAssassin split) and explicitly tell the LLM not to treat absent headers as spoofed.
+- Compare against a leak-free, train-only multinomial Naive Bayes text baseline (`240` train emails: `80` per class; `$0.00` GPU cost; pure Python stdlib).
+
+| Engine / Model | Mode | F1 | Precision | Recall | `hard_ham` FPs | FPR | Valid JSON | Avg Latency |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **`naive_bayes`** | **`240` train** | **`86.3%`** | `91.1%` | `82.0%` | `4/50` | `4.00%` | `100.0%` | **`0.000s`** |
+| `Qwen2.5-7B-Instruct` | `llm_baseline` | `71.6%` | **`93.5%`** | `58.0%` | **`1/50`** | **`2.00%`** | `100.0%` | `0.096s` |
+| `Qwen2.5-7B-Instruct` | `gated_hybrid` | `57.9%` | `84.6%` | `44.0%` | `3/50` | `4.00%` | `100.0%` | `0.079s` |
+| `Qwen2.5-32B-Instruct` | `llm_baseline` | `83.0%` | `78.6%` | **`88.0%`** | `6/50` | `12.00%` | `100.0%` | `0.406s` |
+| `Qwen2.5-32B-Instruct` | `gated_hybrid` | `65.2%` | `52.4%` | `86.0%` | `24/50` | `39.00%` | `100.0%` | `0.469s` |
+
+Raw outputs: `results/sa_v3_*.json`.
+
+> [!IMPORTANT]
+> **Two practical lessons:** (1) On 2002-2003 SpamAssassin (`0/150` `Authentication-Results` / `Received-SPF` headers), even an explicit "headers absent, do not treat as spoofed" prefix still caused both `7B` (`71.6% -> 57.9%` F1) and `32B` (`83.0% -> 65.2%` F1, `6/50 -> 24/50` `hard_ham` FPs) to over-index on the prompt framing. (2) A `$0.00`, stdlib-only **Naive Bayes** baseline (`86.3%` F1, `4.00%` FPR, `0.000s`/email) beat every LLM configuration tested on this corpus.
+
 ## Quick Start (100% Python stdlib)
 
 ```bash
