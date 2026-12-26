@@ -2,7 +2,7 @@
 
 Privacy-first Tier-1 SOC `.eml` phishing analyzer and benchmark comparing **deterministic header/URL/attachment parsing**, **unhardened raw LLMs**, and **hardened hybrid triage** (trusted parser output + `<untrusted_email>` delimiter escaping) across unquantized (`bfloat16`) **`Qwen2.5-7B / 32B / 72B-Instruct`** on **1× AMD Instinct MI300X (ROCm 10.2)**.
 
-![Phishing .eml triage: synthetic hardening vs. real SpamAssassin v2/v3](assets/phish-triage-findings.svg)
+![Phishing .eml triage: synthetic hardening vs. real SpamAssassin v2/v3](assets/phish-triage-findings.jpg)
 
 > [!NOTE]
 > All 40 `.eml` fixtures use RFC 2606 reserved TLDs (`.test`, `.invalid`) and RFC 5737 TEST-NET IPs — zero real phishing URLs or malware. For real-world historical email testing (`hard_ham` FPR), see [soc-realdata-rocm](https://github.com/cygnus25/soc-realdata-rocm).
